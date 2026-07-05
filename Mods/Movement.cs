@@ -19,6 +19,7 @@ namespace StupidTemplate.Mods
         public static GameObject platl;
         public static GameObject platr;
 
+
         public static void Platforms()
         {
             if (ControllerInputPoller.instance.leftGrab)
@@ -33,7 +34,7 @@ namespace StupidTemplate.Mods
                     FixStickyColliders(platl);
 
                     ColorChanger colorChanger = platl.AddComponent<ColorChanger>();
-                    colorChanger.colors = StupidTemplate.Settings.backgroundColor;
+                    colorChanger.colors = US.Settings.backgroundColor;
                 }
                 else
                 {
@@ -69,5 +70,29 @@ namespace StupidTemplate.Mods
                 }
             }
         }
+
+        internal static void Noclip()
+
+// Checks if the right trigger is pressed to toggle noclip
+if (controllerInputPoller.instance.rightControllerIndexFloat > 0.1f)
+{
+    MeshCollider[] colliders = Resources.FindObjectsOfTypeAll<MeshCollider>();
+    foreach (MeshCollider collider in colliders)
+    {
+        collider.enabled = false; // Disables physical walls
     }
 }
+
+bool v = true;
+
+bool v = v;
+
+bool v1 = v;
+
+bool v1 = v;else
+{
+    MeshCollider[] colliders = Resources.FindObjectsOfTypeAll<MeshCollider>();
+    foreach (MeshCollider collider in colliders)
+    {
+        collider.enabled = v; // Re-enables physical walls
+    

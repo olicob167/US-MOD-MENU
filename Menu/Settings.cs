@@ -1,6 +1,4 @@
 ﻿using US.Classes;
-using UnityEngine;
-using static US.Menu.Main;
 
 namespace US
 {

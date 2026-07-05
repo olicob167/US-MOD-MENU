@@ -1,7 +1,4 @@
-﻿using US.Menu;
-using UnityEngine;
-
-namespace US.Classes
+﻿namespace US.Classes
 {
     public class ColorChanger : MonoBehaviour
     {

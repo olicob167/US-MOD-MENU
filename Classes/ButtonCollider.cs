@@ -1,5 +1,3 @@
-using Photon.Pun;
-using UnityEngine;
 using static US.Menu.Main;
 using static US.Settings;
 

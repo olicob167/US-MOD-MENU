@@ -1,10 +1,4 @@
-﻿using Photon.Realtime;
-using Photon.Pun;
-using BepInEx;
-using HarmonyLib;
-using UnityEngine;
-
-namespace US.Classes
+﻿namespace US.Classes
 {
     public class RigManager
     {

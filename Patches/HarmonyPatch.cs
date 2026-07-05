@@ -1,6 +1,4 @@
 ﻿using System.Reflection;
-using HarmonyLib;
-using UnityEngine;
 
 namespace US.Patches
 {

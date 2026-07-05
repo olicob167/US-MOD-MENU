@@ -1,7 +1,6 @@
 ﻿using US.Menu;
 using System;
 using System.Linq;
-using UnityEngine;
 
 namespace US.Classes
 {

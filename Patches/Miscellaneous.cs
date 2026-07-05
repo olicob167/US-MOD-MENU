@@ -1,58 +1,61 @@
-﻿using HarmonyLib;
-using Photon.Pun;
-using System;
-using UnityEngine;
+﻿using System;
 
 namespace US.Patches
 {
-    [HarmonyPatch(typeof(GorillaNot), "SendReport")]
+    [HarmonyPatch(typeof(GorillaNot))]
     public class AntiCheat : MonoBehaviour
     {
+        [HarmonyPatch("SendReport")]
         private static bool Prefix(string susReason, string susId, string susNick)
         {
             return false;
         }
     }
 
-    [HarmonyPatch(typeof(GorillaNot), "LogErrorCount")]
+    [HarmonyPatch(typeof(GorillaNot))]
     public class NoLogErrorCount : MonoBehaviour
     {
+        [HarmonyPatch("LogErrorCount")]
         private static bool Prefix(string logString, string stackTrace, LogType type)
         {
             return false;
         }
     }
 
-    [HarmonyPatch(typeof(GorillaNot), "CloseInvalidRoom")]
+    [HarmonyPatch(typeof(GorillaNot))]
     public class NoCloseInvalidRoom : MonoBehaviour
     {
+        [HarmonyPatch("CloseInvalidRoom")]
         private static bool Prefix()
         {
             return false;
         }
     }
 
-    [HarmonyPatch(typeof(GorillaNot), "CheckReports")]
+    [HarmonyPatch(typeof(GorillaNot))]
     public class NoCheckReports : MonoBehaviour
     {
+        [HarmonyPatch("CheckReports")]
         private static bool Prefix()
         {
             return false;
         }
     }
 
-    [HarmonyPatch(typeof(GorillaNot), "QuitDelay", MethodType.Enumerator)]
+    [HarmonyPatch(typeof(GorillaNot))]
     public class NoQuitDelay : MonoBehaviour
     {
+        [HarmonyPatch("QuitDelay", MethodType.Enumerator)]
         private static bool Prefix()
         {
             return false;
         }
     }
 
-    [HarmonyPatch(typeof(GorillaNot), "IncrementRPCCallLocal")]
+    [HarmonyPatch(typeof(GorillaNot))]
     public class NoIncrementRPCCallLocal : MonoBehaviour
     {
+        [HarmonyPatch("IncrementRPCCallLocal")]
         private static bool Prefix(PhotonMessageInfoWrapped infoWrapped, string rpcFunction)
         {
             // Debug.Log(info.Sender.NickName + " sent rpc: " + rpcFunction);
@@ -60,18 +63,20 @@ namespace US.Patches
         }
     }
 
-    [HarmonyPatch(typeof(GorillaNot), "GetRPCCallTracker")]
+    [HarmonyPatch(typeof(GorillaNot))]
     public class NoGetRPCCallTracker : MonoBehaviour
     {
+        [HarmonyPatch("GetRPCCallTracker")]
         private static bool Prefix()
         {
             return false;
         }
     }
 
-    [HarmonyPatch(typeof(GorillaNot), "IncrementRPCCall", new Type[] { typeof(PhotonMessageInfo), typeof(string) })]
+    [HarmonyPatch(typeof(GorillaNot))]
     public class NoIncrementRPCCall : MonoBehaviour
     {
+        [HarmonyPatch("IncrementRPCCall")]
         private static bool Prefix(PhotonMessageInfo info, string callingMethod = "")
         {
             return false;
@@ -79,9 +84,10 @@ namespace US.Patches
     }
 
     // Thanks DrPerky
-    [HarmonyPatch(typeof(VRRig), "IncrementRPC", new Type[] { typeof(PhotonMessageInfoWrapped), typeof(string) })]
+    [HarmonyPatch(typeof(VRRig))]
     public class NoIncrementRPC : MonoBehaviour
     {
+        [HarmonyPatch("IncrementRPC")]
         private static bool Prefix(PhotonMessageInfoWrapped info, string sourceCall)
         {
             return false;

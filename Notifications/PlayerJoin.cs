@@ -1,10 +1,4 @@
-﻿using HarmonyLib;
-using US.Notifications;
-using Photon.Pun;
-using Photon.Realtime;
-using System.IO;
-using UnityEngine;
-using static US.Menu.Main;
+﻿using US.Notifications;
 
 namespace US.Patches
 {

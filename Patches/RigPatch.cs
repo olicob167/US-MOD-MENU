@@ -1,7 +1,4 @@
-﻿using HarmonyLib;
-using UnityEngine;
-
-namespace US.Patches
+﻿namespace US.Patches
 {
     [HarmonyPatch(typeof(VRRig), "OnDisable")]
     public class GhostPatch : MonoBehaviour

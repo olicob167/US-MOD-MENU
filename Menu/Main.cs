@@ -1,16 +1,8 @@
-﻿using BepInEx;
-using GorillaLocomotion;
-using HarmonyLib;
-using US.Classes;
+﻿using US.Classes;
 using US.Notifications;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using UnityEngine;
-using UnityEngine.InputSystem;
-using UnityEngine.UI;
-using UnityEngine.UIElements;
-using static US.Menu.Buttons;
 using static US.Settings;
 
 /*
@@ -28,7 +20,7 @@ using static US.Settings;
  * Thank you, and enjoy the template!
  */
 
-namespace StupidTemplate.Menu
+namespace US.Menu
 {
     [HarmonyPatch(typeof(GTPlayer), "LateUpdate")]
     public class Main : MonoBehaviour

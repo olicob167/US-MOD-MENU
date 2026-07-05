@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using static StupidTemplate.Menu.Main;
-
-namespace StupidTemplate.Mods.Settings
+﻿namespace StupidTemplate.Mods.Settings
 {
     public class Movement
     {

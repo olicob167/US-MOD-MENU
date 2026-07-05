@@ -1,9 +1,5 @@
 ﻿using System;
 using System.Linq;
-using BepInEx;
-using UnityEngine;
-using UnityEngine.UI;
-using static StupidTemplate.Settings;
 
 namespace US.Notifications
 {
@@ -131,6 +127,11 @@ namespace US.Notifications
                 }
             }
             NotifiText.text = text;
+        }
+
+        internal static void SendNotification(object value)
+        {
+            throw new NotImplementedException();
         }
 
         private GameObject HUDObj;

@@ -1,8 +1,4 @@
-﻿using System;
-using HarmonyLib;
-using UnityEngine;
-
-namespace US.Patches
+﻿namespace US.Patches
 {
     [HarmonyPatch(typeof(GameObject))]
     [HarmonyPatch("CreatePrimitive", 0)]

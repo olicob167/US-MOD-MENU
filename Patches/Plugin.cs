@@ -1,5 +1,4 @@
-﻿using BepInEx;
-using System.ComponentModel;
+﻿using System.ComponentModel;
 
 namespace US.Patches
 {

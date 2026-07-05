@@ -1,11 +1,11 @@
-﻿using GorillaLocomotion;
-using StupidTemplate.Classes;
-using UnityEngine;
-using static StupidTemplate.Menu.Main;
+﻿using US.Classes;
+using System;
+using System.Numerics;
+using static US.Menu.Main;
 
-namespace StupidTemplate.Mods
+namespace US.Mods
 {
-    public class Movement
+    public class Movement : IMovement
     {
         public static void Fly()
         {
@@ -18,7 +18,7 @@ namespace StupidTemplate.Mods
 
         public static GameObject platl;
         public static GameObject platr;
-
+       
 
         public static void Platforms()
         {
@@ -73,12 +73,12 @@ namespace StupidTemplate.Mods
 
         internal static void Noclip()
 
-// Checks if the right trigger is pressed to toggle noclip
-if (controllerInputPoller.instance.rightControllerIndexFloat > 0.1f)
-{
+          // Checks if the right trigger is pressed to toggle noclip
+         if (controllerInputPoller.instance.rightControllerIndexFloat > 0.1f)
+         {
     MeshCollider[] colliders = Resources.FindObjectsOfTypeAll<MeshCollider>();
     foreach (MeshCollider collider in colliders)
-    {
+         {
         collider.enabled = false; // Disables physical walls
     }
 }
